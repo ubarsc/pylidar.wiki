@@ -22,7 +22,7 @@ https://drive.google.com/open?id=0ByrUZTf6gKJ_Z2M1eG1UTmQxVzg
 
 md5: aa6952e679a0b7d275b99948a56efab0
 
-testdata_10.tar.bz2: (for 0.4.1 and 0.4.2)
+testdata_10.tar.bz2: (for 0.4.1, 0.4.2 and 0.4.3)
 -------------------------------
 
 https://drive.google.com/open?id=1GkCaQnb9M9WVqKsRiWGnOLorFHiGvEaK
